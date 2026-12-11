@@ -1,0 +1,7 @@
+[01m[K/home/agi/test/my_ws/src/my_battery/src/pmu.cpp:[m[K In function ‘[01m[Kvoid cb(aimdk_msgs::msg::PmuState_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/agi/test/my_ws/src/my_battery/src/pmu.cpp:8:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst SharedPtr[m[K’ {aka ‘[01m[Kconst class std::shared_ptr<aimdk_msgs::msg::PmuState_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kbattery_pack_voltage[m[K’
+    8 |             printf("voltage:%lf",msg.[01;31m[Kbattery_pack_voltage[m[K);
+      |                                      [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pmu.dir/build.make:76: CMakeFiles/pmu.dir/src/pmu.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pmu.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

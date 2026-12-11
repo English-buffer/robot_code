@@ -1,0 +1,16 @@
+[31mCMake Error at CMakeLists.txt:12 (find_package):
+  By not providing "Findhal.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "hal", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "hal" with any of
+  the following names:
+
+    halConfig.cmake
+    hal-config.cmake
+
+  Add the installation prefix of "hal" to CMAKE_PREFIX_PATH or set "hal_DIR"
+  to a directory containing one of the above files.  If "hal" provides a
+  separate development package or SDK, be sure it has been installed.
+
+[0m

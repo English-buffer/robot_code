@@ -1,0 +1,10 @@
+/home/agi/test/my_ws/build/my_battery/CMakeFiles/uninstall.dir
+/home/agi/test/my_ws/build/my_battery/CMakeFiles/my_battery_uninstall.dir
+/home/agi/test/my_ws/build/my_battery/CMakeFiles/pmu.dir
+/home/agi/test/my_ws/build/my_battery/CMakeFiles/test.dir
+/home/agi/test/my_ws/build/my_battery/CMakeFiles/edit_cache.dir
+/home/agi/test/my_ws/build/my_battery/CMakeFiles/rebuild_cache.dir
+/home/agi/test/my_ws/build/my_battery/CMakeFiles/list_install_components.dir
+/home/agi/test/my_ws/build/my_battery/CMakeFiles/install.dir
+/home/agi/test/my_ws/build/my_battery/CMakeFiles/install/local.dir
+/home/agi/test/my_ws/build/my_battery/CMakeFiles/install/strip.dir

@@ -1,0 +1,23 @@
+[0.002s] Invoking command in '/home/agi/test/my_ws/build/my_battery': AMENT_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/agi/test/my_ws/install/aimdk_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_battery -- -j8 -l8
+[0.035s] [ 50%] [32mBuilding CXX object CMakeFiles/pmu.dir/src/pmu.cpp.o[0m
+[15.793s] [100%] [32m[1mLinking CXX executable pmu[0m
+[16.603s] [100%] Built target pmu
+[16.613s] Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': AMENT_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/agi/test/my_ws/install/aimdk_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_battery -- -j8 -l8
+[16.615s] Invoking command in '/home/agi/test/my_ws/build/my_battery': AMENT_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/agi/test/my_ws/install/aimdk_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_battery
+[16.618s] -- Install configuration: ""
+[16.619s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/package_run_dependencies/my_battery
+[16.619s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/parent_prefix_path/my_battery
+[16.620s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/ament_prefix_path.sh
+[16.620s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/ament_prefix_path.dsv
+[16.620s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/path.sh
+[16.620s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/path.dsv
+[16.621s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.bash
+[16.621s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.sh
+[16.621s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.zsh
+[16.621s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.dsv
+[16.621s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/package.dsv
+[16.622s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/packages/my_battery
+[16.622s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/cmake/my_batteryConfig.cmake
+[16.622s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/cmake/my_batteryConfig-version.cmake
+[16.622s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/package.xml
+[16.625s] Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': AMENT_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/agi/test/my_ws/install/aimdk_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_battery

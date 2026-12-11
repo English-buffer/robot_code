@@ -1,0 +1,22 @@
+[0.001s] Invoking command in '/home/agi/test/my_ws/build/my_battery': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_battery -- -j8 -l8
+[1.060s] [100%] Built target pmu
+[1.714s] Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_battery -- -j8 -l8
+[1.722s] Invoking command in '/home/agi/test/my_ws/build/my_battery': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_battery
+[1.741s] -- Install configuration: ""
+[1.742s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/lib/my_battery/pmu
+[1.742s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/package_run_dependencies/my_battery
+[1.742s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/parent_prefix_path/my_battery
+[1.744s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/ament_prefix_path.sh
+[1.745s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/ament_prefix_path.dsv
+[1.745s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/path.sh
+[1.745s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/path.dsv
+[1.745s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.bash
+[1.746s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.sh
+[1.746s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.zsh
+[1.746s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.dsv
+[1.747s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/package.dsv
+[1.747s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/packages/my_battery
+[1.747s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/cmake/my_batteryConfig.cmake
+[1.747s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/cmake/my_batteryConfig-version.cmake
+[1.747s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/package.xml
+[1.789s] Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_battery

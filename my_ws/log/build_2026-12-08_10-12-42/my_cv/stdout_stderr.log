@@ -1,0 +1,25 @@
+/usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+running egg_info
+writing ../../build/my_cv/my_cv.egg-info/PKG-INFO
+writing dependency_links to ../../build/my_cv/my_cv.egg-info/dependency_links.txt
+writing requirements to ../../build/my_cv/my_cv.egg-info/requires.txt
+writing top-level names to ../../build/my_cv/my_cv.egg-info/top_level.txt
+reading manifest file '../../build/my_cv/my_cv.egg-info/SOURCES.txt'
+writing manifest file '../../build/my_cv/my_cv.egg-info/SOURCES.txt'
+running build
+running build_py
+copying my_cv/left_eye.py -> /home/agi/test/my_ws/build/my_cv/build/lib/my_cv
+copying my_cv/__init__.py -> /home/agi/test/my_ws/build/my_cv/build/lib/my_cv
+running install
+running install_lib
+copying /home/agi/test/my_ws/build/my_cv/build/lib/my_cv/left_eye.py -> /home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages/my_cv
+byte-compiling /home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages/my_cv/left_eye.py to left_eye.cpython-310.pyc
+running install_data
+copying resource/my_cv -> /home/agi/test/my_ws/install/my_cv/share/ament_index/resource_index/packages
+copying package.xml -> /home/agi/test/my_ws/install/my_cv/share/my_cv
+running install_egg_info
+removing '/home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages/my_cv-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/my_cv/my_cv.egg-info to /home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages/my_cv-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/agi/test/my_ws/build/my_cv/install.log'

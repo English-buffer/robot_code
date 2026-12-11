@@ -1,0 +1,7 @@
+/usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+  File "/home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages/my_voice/my_tts.py", line 18
+    or i in range(8):
+    ^^
+SyntaxError: invalid syntax
+

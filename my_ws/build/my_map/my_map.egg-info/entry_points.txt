@@ -1,0 +1,2 @@
+[console_scripts]
+my_map = my_map.my_map:main

@@ -1,0 +1,7 @@
+/usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+  File "/home/agi/test/my_ws/install/my_map/lib/python3.10/site-packages/my_map/my_map.py", line 24
+    node.get_logger().info(f"map_id: {result.map_id},path:{result.map_path},resolution:{result.map_info.resolution},
+                           ^
+SyntaxError: unterminated string literal (detected at line 24)
+

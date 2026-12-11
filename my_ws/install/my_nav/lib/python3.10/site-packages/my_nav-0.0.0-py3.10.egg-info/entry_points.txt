@@ -1,0 +1,6 @@
+[console_scripts]
+my_local = my_nav.my_local:main
+my_nav = my_nav.my_nav:main
+my_restart = my_nav.my_restart:main
+my_state = my_nav.my_state:main
+my_tasking = my_nav.my_tasking:main

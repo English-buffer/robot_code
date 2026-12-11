@@ -1,0 +1,7 @@
+{
+  "package_name": "data_pkg",
+  "non_idl_tuples": [
+    "/home/agi/test/my_ws/src/data_pkg:msg/NavTarget.msg",
+    "/home/agi/test/my_ws/src/data_pkg:msg/Task.msg"
+  ]
+}

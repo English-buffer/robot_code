@@ -1,0 +1,25 @@
+[01m[K/home/agi/test/my_ws/src/my_battery/src/pmu.cpp:[m[K In function ‘[01m[Kvoid cb(aimdk_msgs::msg::PmuState_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/agi/test/my_ws/src/my_battery/src/pmu.cpp:4:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    4 | void cb([01;35m[Kconst aimdk_msgs::msg::PmuState::SharedPtr msg[m[K)
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/agi/test/my_ws/src/my_battery/src/pmu.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/agi/test/my_ws/src/my_battery/src/pmu.cpp:20:43:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kspin_some(rclcpp::Node&)[m[K’
+   20 |                          [01;31m[Krclcpp::spin_some(node)[m[K;
+      |                          [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/agi/test/my_ws/src/my_battery/src/pmu.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:35:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::spin_some(rclcpp::node_interfaces::NodeBaseInterface::SharedPtr)[m[K’
+   35 | [01;36m[Kspin_some[m[K(rclcpp::node_interfaces::NodeBaseInterface::SharedPtr node_ptr);
+      | [01;36m[K^~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:35:65:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Krclcpp::Node[m[K’ to ‘[01m[Krclcpp::node_interfaces::NodeBaseInterface::SharedPtr[m[K’ {aka ‘[01m[Kstd::shared_ptr<rclcpp::node_interfaces::NodeBaseInterface>[m[K’}
+   35 | spin_some([01;36m[Krclcpp::node_interfaces::NodeBaseInterface::SharedPtr node_ptr[m[K);
+      |           [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:39:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::spin_some(rclcpp::Node::SharedPtr)[m[K’
+   39 | [01;36m[Kspin_some[m[K(rclcpp::Node::SharedPtr node_ptr);
+      | [01;36m[K^~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:39:35:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Krclcpp::Node[m[K’ to ‘[01m[Krclcpp::Node::SharedPtr[m[K’ {aka ‘[01m[Kstd::shared_ptr<rclcpp::Node>[m[K’}
+   39 | spin_some([01;36m[Krclcpp::Node::SharedPtr node_ptr[m[K);
+      |           [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pmu.dir/build.make:76: CMakeFiles/pmu.dir/src/pmu.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pmu.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,27 @@
+[3.207s] Invoking command in '/home/agi/test/my_ws/src/my_map': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble PYTHONPATH=/home/agi/test/my_ws/build/my_map/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_map/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_map build --build-base /home/agi/test/my_ws/build/my_map/build install --record /home/agi/test/my_ws/build/my_map/install.log --single-version-externally-managed install_data
+[3.691s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[3.691s]   warnings.warn(msg)
+[4.006s] running egg_info
+[4.041s] writing ../../build/my_map/my_map.egg-info/PKG-INFO
+[4.042s] writing dependency_links to ../../build/my_map/my_map.egg-info/dependency_links.txt
+[4.042s] writing entry points to ../../build/my_map/my_map.egg-info/entry_points.txt
+[4.043s] writing requirements to ../../build/my_map/my_map.egg-info/requires.txt
+[4.043s] writing top-level names to ../../build/my_map/my_map.egg-info/top_level.txt
+[4.117s] reading manifest file '../../build/my_map/my_map.egg-info/SOURCES.txt'
+[4.120s] writing manifest file '../../build/my_map/my_map.egg-info/SOURCES.txt'
+[4.121s] running build
+[4.121s] running build_py
+[4.121s] copying my_map/__init__.py -> /home/agi/test/my_ws/build/my_map/build/lib/my_map
+[4.122s] copying my_map/my_map.py -> /home/agi/test/my_ws/build/my_map/build/lib/my_map
+[4.125s] running install
+[4.133s] running install_lib
+[4.169s] running install_data
+[4.169s] copying resource/my_map -> /home/agi/test/my_ws/install/my_map/share/ament_index/resource_index/packages
+[4.170s] copying package.xml -> /home/agi/test/my_ws/install/my_map/share/my_map
+[4.171s] running install_egg_info
+[4.208s] removing '/home/agi/test/my_ws/install/my_map/lib/python3.10/site-packages/my_map-0.0.0-py3.10.egg-info' (and everything under it)
+[4.209s] Copying ../../build/my_map/my_map.egg-info to /home/agi/test/my_ws/install/my_map/lib/python3.10/site-packages/my_map-0.0.0-py3.10.egg-info
+[4.211s] running install_scripts
+[4.484s] Installing my_map script to /home/agi/test/my_ws/install/my_map/lib/my_map
+[4.485s] writing list of installed files to '/home/agi/test/my_ws/build/my_map/install.log'
+[4.605s] Invoked command in '/home/agi/test/my_ws/src/my_map' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble PYTHONPATH=/home/agi/test/my_ws/build/my_map/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_map/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_map build --build-base /home/agi/test/my_ws/build/my_map/build install --record /home/agi/test/my_ws/build/my_map/install.log --single-version-externally-managed install_data

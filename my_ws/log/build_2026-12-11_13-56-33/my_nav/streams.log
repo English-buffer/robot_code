@@ -1,0 +1,37 @@
+[2.214s] Invoking command in '/home/agi/test/my_ws/src/my_nav': AMENT_PREFIX_PATH=/home/agi/test/my_ws/install/data_pkg:/home/agi/test/my_ws/install/aimdk_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/data_pkg:/home/agi/test/my_ws/install/aimdk_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/agi/test/my_ws/install/data_pkg/lib:/home/agi/test/my_ws/install/aimdk_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/agi/test/my_ws/build/my_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages:/home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages:/home/agi/test/my_ws/install/aimdk_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_nav build --build-base /home/agi/test/my_ws/build/my_nav/build install --record /home/agi/test/my_ws/build/my_nav/install.log --single-version-externally-managed install_data
+[2.801s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[2.801s]   warnings.warn(msg)
+[3.019s] running egg_info
+[3.052s] writing ../../build/my_nav/my_nav.egg-info/PKG-INFO
+[3.054s] writing dependency_links to ../../build/my_nav/my_nav.egg-info/dependency_links.txt
+[3.059s] writing entry points to ../../build/my_nav/my_nav.egg-info/entry_points.txt
+[3.061s] writing requirements to ../../build/my_nav/my_nav.egg-info/requires.txt
+[3.062s] writing top-level names to ../../build/my_nav/my_nav.egg-info/top_level.txt
+[3.132s] reading manifest file '../../build/my_nav/my_nav.egg-info/SOURCES.txt'
+[3.136s] writing manifest file '../../build/my_nav/my_nav.egg-info/SOURCES.txt'
+[3.137s] running build
+[3.137s] running build_py
+[3.137s] copying my_nav/my_restart.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[3.138s] copying my_nav/my_state.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[3.138s] copying my_nav/my_nav.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[3.139s] copying my_nav/__init__.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[3.139s] copying my_nav/my_local.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[3.139s] running install
+[3.146s] running install_lib
+[3.185s] copying /home/agi/test/my_ws/build/my_nav/build/lib/my_nav/my_restart.py -> /home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav
+[3.185s] copying /home/agi/test/my_ws/build/my_nav/build/lib/my_nav/my_state.py -> /home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav
+[3.187s] byte-compiling /home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav/my_restart.py to my_restart.cpython-310.pyc
+[3.190s] byte-compiling /home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav/my_state.py to my_state.cpython-310.pyc
+[3.191s] running install_data
+[3.192s] copying resource/my_nav -> /home/agi/test/my_ws/install/my_nav/share/ament_index/resource_index/packages
+[3.193s] copying package.xml -> /home/agi/test/my_ws/install/my_nav/share/my_nav
+[3.193s] running install_egg_info
+[3.225s] removing '/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav-0.0.0-py3.10.egg-info' (and everything under it)
+[3.225s] Copying ../../build/my_nav/my_nav.egg-info to /home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav-0.0.0-py3.10.egg-info
+[3.228s] running install_scripts
+[3.458s] Installing my_local script to /home/agi/test/my_ws/install/my_nav/lib/my_nav
+[3.459s] Installing my_nav script to /home/agi/test/my_ws/install/my_nav/lib/my_nav
+[3.459s] Installing my_restart script to /home/agi/test/my_ws/install/my_nav/lib/my_nav
+[3.463s] Installing my_state script to /home/agi/test/my_ws/install/my_nav/lib/my_nav
+[3.464s] writing list of installed files to '/home/agi/test/my_ws/build/my_nav/install.log'
+[3.539s] Invoked command in '/home/agi/test/my_ws/src/my_nav' returned '0': AMENT_PREFIX_PATH=/home/agi/test/my_ws/install/data_pkg:/home/agi/test/my_ws/install/aimdk_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/data_pkg:/home/agi/test/my_ws/install/aimdk_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/agi/test/my_ws/install/data_pkg/lib:/home/agi/test/my_ws/install/aimdk_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/agi/test/my_ws/build/my_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages:/home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages:/home/agi/test/my_ws/install/aimdk_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_nav build --build-base /home/agi/test/my_ws/build/my_nav/build install --record /home/agi/test/my_ws/build/my_nav/install.log --single-version-externally-managed install_data

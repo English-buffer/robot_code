@@ -1,0 +1,4 @@
+Invoking command in '/home/agi/test/my_ws/build/aimdk_msgs': /usr/local/bin/cmake --build /home/agi/test/my_ws/build/aimdk_msgs -- -j8 -l8
+Invoked command in '/home/agi/test/my_ws/build/aimdk_msgs' returned '0': /usr/local/bin/cmake --build /home/agi/test/my_ws/build/aimdk_msgs -- -j8 -l8
+Invoking command in '/home/agi/test/my_ws/build/aimdk_msgs': /usr/local/bin/cmake --install /home/agi/test/my_ws/build/aimdk_msgs
+Invoked command in '/home/agi/test/my_ws/build/aimdk_msgs' returned '0': /usr/local/bin/cmake --install /home/agi/test/my_ws/build/aimdk_msgs

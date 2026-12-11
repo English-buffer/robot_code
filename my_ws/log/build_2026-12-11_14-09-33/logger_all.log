@@ -1,0 +1,553 @@
+[0.211s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.211s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffa5897a30>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffa5a80a90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffa5a80a90>>, mixin_verb=('build',))
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.288s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/agi/test/my_ws'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.289s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/aimdk_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/aimdk_msgs) by extension 'ignore'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/aimdk_msgs) by extension 'ignore_ament_install'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/aimdk_msgs) by extensions ['colcon_pkg']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/aimdk_msgs) by extension 'colcon_pkg'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/aimdk_msgs) by extensions ['colcon_meta']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/aimdk_msgs) by extension 'colcon_meta'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/aimdk_msgs) by extensions ['ros']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/aimdk_msgs) by extension 'ros'
+[0.326s] DEBUG:colcon.colcon_core.package_identification:Package 'src/aimdk_msgs' with type 'ros.ament_cmake' and name 'aimdk_msgs'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/data_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/data_pkg) by extension 'ignore'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/data_pkg) by extension 'ignore_ament_install'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/data_pkg) by extensions ['colcon_pkg']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/data_pkg) by extension 'colcon_pkg'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/data_pkg) by extensions ['colcon_meta']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/data_pkg) by extension 'colcon_meta'
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(src/data_pkg) by extensions ['ros']
+[0.328s] Level 1:colcon.colcon_core.package_identification:_identify(src/data_pkg) by extension 'ros'
+[0.329s] DEBUG:colcon.colcon_core.package_identification:Package 'src/data_pkg' with type 'ros.ament_cmake' and name 'data_pkg'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_battery) by extensions ['ignore', 'ignore_ament_install']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_battery) by extension 'ignore'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_battery) by extension 'ignore_ament_install'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_battery) by extensions ['colcon_pkg']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_battery) by extension 'colcon_pkg'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_battery) by extensions ['colcon_meta']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_battery) by extension 'colcon_meta'
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_battery) by extensions ['ros']
+[0.330s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_battery) by extension 'ros'
+[0.331s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_battery' with type 'ros.ament_cmake' and name 'my_battery'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cv) by extensions ['ignore', 'ignore_ament_install']
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cv) by extension 'ignore'
+[0.331s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cv) by extension 'ignore_ament_install'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cv) by extensions ['colcon_pkg']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cv) by extension 'colcon_pkg'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cv) by extensions ['colcon_meta']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cv) by extension 'colcon_meta'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cv) by extensions ['ros']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cv) by extension 'ros'
+[0.333s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_cv' with type 'ros.ament_python' and name 'my_cv'
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_face) by extensions ['ignore', 'ignore_ament_install']
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_face) by extension 'ignore'
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_face) by extension 'ignore_ament_install'
+[0.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_face) by extensions ['colcon_pkg']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_face) by extension 'colcon_pkg'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_face) by extensions ['colcon_meta']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_face) by extension 'colcon_meta'
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_face) by extensions ['ros']
+[0.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_face) by extension 'ros'
+[0.335s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_face' with type 'ros.ament_python' and name 'my_face'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_map) by extensions ['ignore', 'ignore_ament_install']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_map) by extension 'ignore'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_map) by extension 'ignore_ament_install'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_map) by extensions ['colcon_pkg']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_map) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_map) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_map) by extension 'colcon_meta'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_map) by extensions ['ros']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_map) by extension 'ros'
+[0.337s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_map' with type 'ros.ament_python' and name 'my_map'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_nav) by extensions ['ignore', 'ignore_ament_install']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_nav) by extension 'ignore'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_nav) by extension 'ignore_ament_install'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_nav) by extensions ['colcon_pkg']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_nav) by extension 'colcon_pkg'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_nav) by extensions ['colcon_meta']
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_nav) by extension 'colcon_meta'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_nav) by extensions ['ros']
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_nav) by extension 'ros'
+[0.339s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_nav' with type 'ros.ament_python' and name 'my_nav'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_voice) by extensions ['ignore', 'ignore_ament_install']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_voice) by extension 'ignore'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_voice) by extension 'ignore_ament_install'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_voice) by extensions ['colcon_pkg']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_voice) by extension 'colcon_pkg'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_voice) by extensions ['colcon_meta']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_voice) by extension 'colcon_meta'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_voice) by extensions ['ros']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_voice) by extension 'ros'
+[0.341s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_voice' with type 'ros.ament_python' and name 'my_voice'
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.382s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.382s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.386s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/agi/test/my_ws/install
+[0.388s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 258 installed packages in /opt/ros/humble
+[0.390s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.436s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'aimdk_msgs' is in: /home/agi/test/my_ws/install/aimdk_msgs
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding aimdk_msgs
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'aimdk_msgs' build argument 'cmake_args' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'aimdk_msgs' build argument 'cmake_target' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'aimdk_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'aimdk_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'aimdk_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'aimdk_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'aimdk_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'aimdk_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'aimdk_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.438s] DEBUG:colcon.colcon_core.verb:Building package 'aimdk_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/agi/test/my_ws/build/aimdk_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/agi/test/my_ws/install/aimdk_msgs', 'merge_install': False, 'path': '/home/agi/test/my_ws/src/aimdk_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.439s] Level 5:colcon.colcon_core.verb:set package 'data_pkg' build argument 'cmake_args' from command line to 'None'
+[0.439s] Level 5:colcon.colcon_core.verb:set package 'data_pkg' build argument 'cmake_target' from command line to 'None'
+[0.439s] Level 5:colcon.colcon_core.verb:set package 'data_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.439s] Level 5:colcon.colcon_core.verb:set package 'data_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.439s] Level 5:colcon.colcon_core.verb:set package 'data_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.439s] Level 5:colcon.colcon_core.verb:set package 'data_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.439s] Level 5:colcon.colcon_core.verb:set package 'data_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.439s] Level 5:colcon.colcon_core.verb:set package 'data_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.439s] Level 5:colcon.colcon_core.verb:set package 'data_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.439s] DEBUG:colcon.colcon_core.verb:Building package 'data_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/agi/test/my_ws/build/data_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/agi/test/my_ws/install/data_pkg', 'merge_install': False, 'path': '/home/agi/test/my_ws/src/data_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.440s] Level 5:colcon.colcon_core.verb:set package 'my_cv' build argument 'cmake_args' from command line to 'None'
+[0.440s] Level 5:colcon.colcon_core.verb:set package 'my_cv' build argument 'cmake_target' from command line to 'None'
+[0.440s] Level 5:colcon.colcon_core.verb:set package 'my_cv' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.440s] Level 5:colcon.colcon_core.verb:set package 'my_cv' build argument 'cmake_clean_cache' from command line to 'False'
+[0.440s] Level 5:colcon.colcon_core.verb:set package 'my_cv' build argument 'cmake_clean_first' from command line to 'False'
+[0.440s] Level 5:colcon.colcon_core.verb:set package 'my_cv' build argument 'cmake_force_configure' from command line to 'False'
+[0.440s] Level 5:colcon.colcon_core.verb:set package 'my_cv' build argument 'ament_cmake_args' from command line to 'None'
+[0.440s] Level 5:colcon.colcon_core.verb:set package 'my_cv' build argument 'catkin_cmake_args' from command line to 'None'
+[0.440s] Level 5:colcon.colcon_core.verb:set package 'my_cv' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.440s] DEBUG:colcon.colcon_core.verb:Building package 'my_cv' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/agi/test/my_ws/build/my_cv', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/agi/test/my_ws/install/my_cv', 'merge_install': False, 'path': '/home/agi/test/my_ws/src/my_cv', 'symlink_install': False, 'test_result_base': None}
+[0.440s] Level 5:colcon.colcon_core.verb:set package 'my_battery' build argument 'cmake_args' from command line to 'None'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_battery' build argument 'cmake_target' from command line to 'None'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_battery' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_battery' build argument 'cmake_clean_cache' from command line to 'False'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_battery' build argument 'cmake_clean_first' from command line to 'False'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_battery' build argument 'cmake_force_configure' from command line to 'False'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_battery' build argument 'ament_cmake_args' from command line to 'None'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_battery' build argument 'catkin_cmake_args' from command line to 'None'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_battery' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.441s] DEBUG:colcon.colcon_core.verb:Building package 'my_battery' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/agi/test/my_ws/build/my_battery', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/agi/test/my_ws/install/my_battery', 'merge_install': False, 'path': '/home/agi/test/my_ws/src/my_battery', 'symlink_install': False, 'test_result_base': None}
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_face' build argument 'cmake_args' from command line to 'None'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_face' build argument 'cmake_target' from command line to 'None'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_face' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_face' build argument 'cmake_clean_cache' from command line to 'False'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_face' build argument 'cmake_clean_first' from command line to 'False'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_face' build argument 'cmake_force_configure' from command line to 'False'
+[0.441s] Level 5:colcon.colcon_core.verb:set package 'my_face' build argument 'ament_cmake_args' from command line to 'None'
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_face' build argument 'catkin_cmake_args' from command line to 'None'
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_face' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.442s] DEBUG:colcon.colcon_core.verb:Building package 'my_face' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/agi/test/my_ws/build/my_face', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/agi/test/my_ws/install/my_face', 'merge_install': False, 'path': '/home/agi/test/my_ws/src/my_face', 'symlink_install': False, 'test_result_base': None}
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_map' build argument 'cmake_args' from command line to 'None'
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_map' build argument 'cmake_target' from command line to 'None'
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_map' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_map' build argument 'cmake_clean_cache' from command line to 'False'
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_map' build argument 'cmake_clean_first' from command line to 'False'
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_map' build argument 'cmake_force_configure' from command line to 'False'
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_map' build argument 'ament_cmake_args' from command line to 'None'
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_map' build argument 'catkin_cmake_args' from command line to 'None'
+[0.442s] Level 5:colcon.colcon_core.verb:set package 'my_map' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.442s] DEBUG:colcon.colcon_core.verb:Building package 'my_map' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/agi/test/my_ws/build/my_map', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/agi/test/my_ws/install/my_map', 'merge_install': False, 'path': '/home/agi/test/my_ws/src/my_map', 'symlink_install': False, 'test_result_base': None}
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'my_nav' build argument 'cmake_args' from command line to 'None'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'my_nav' build argument 'cmake_target' from command line to 'None'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'my_nav' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'my_nav' build argument 'cmake_clean_cache' from command line to 'False'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'my_nav' build argument 'cmake_clean_first' from command line to 'False'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'my_nav' build argument 'cmake_force_configure' from command line to 'False'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'my_nav' build argument 'ament_cmake_args' from command line to 'None'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'my_nav' build argument 'catkin_cmake_args' from command line to 'None'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'my_nav' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.443s] DEBUG:colcon.colcon_core.verb:Building package 'my_nav' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/agi/test/my_ws/build/my_nav', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/agi/test/my_ws/install/my_nav', 'merge_install': False, 'path': '/home/agi/test/my_ws/src/my_nav', 'symlink_install': False, 'test_result_base': None}
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_voice' build argument 'cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_voice' build argument 'cmake_target' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_voice' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_voice' build argument 'cmake_clean_cache' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_voice' build argument 'cmake_clean_first' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_voice' build argument 'cmake_force_configure' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_voice' build argument 'ament_cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_voice' build argument 'catkin_cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_voice' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.444s] DEBUG:colcon.colcon_core.verb:Building package 'my_voice' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/agi/test/my_ws/build/my_voice', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/agi/test/my_ws/install/my_voice', 'merge_install': False, 'path': '/home/agi/test/my_ws/src/my_voice', 'symlink_install': False, 'test_result_base': None}
+[0.444s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.446s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.446s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/agi/test/my_ws/src/aimdk_msgs' with build type 'ament_cmake'
+[0.447s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/agi/test/my_ws/src/aimdk_msgs'
+[0.450s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.451s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.451s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.458s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/agi/test/my_ws/src/data_pkg' with build type 'ament_cmake'
+[0.458s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/agi/test/my_ws/src/data_pkg'
+[0.459s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.459s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.465s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/agi/test/my_ws/src/my_cv' with build type 'ament_python'
+[0.465s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_cv', 'ament_prefix_path')
+[0.466s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_cv/share/my_cv/hook/ament_prefix_path.ps1'
+[0.467s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_cv/share/my_cv/hook/ament_prefix_path.dsv'
+[0.468s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_cv/share/my_cv/hook/ament_prefix_path.sh'
+[0.470s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.470s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.483s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/build/aimdk_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --build /home/agi/test/my_ws/build/aimdk_msgs -- -j8 -l8
+[0.490s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/build/data_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --build /home/agi/test/my_ws/build/data_pkg -- -j8 -l8
+[0.978s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/agi/test/my_ws/src/my_cv'
+[0.979s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.979s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.991s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/build/aimdk_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --build /home/agi/test/my_ws/build/aimdk_msgs -- -j8 -l8
+[1.004s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/build/aimdk_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --install /home/agi/test/my_ws/build/aimdk_msgs
+[1.236s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(aimdk_msgs)
+[1.251s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs' for CMake module files
+[1.255s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs' for CMake config files
+[1.278s] Level 1:colcon.colcon_core.shell:create_environment_hook('aimdk_msgs', 'cmake_prefix_path')
+[1.279s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/cmake_prefix_path.ps1'
+[1.281s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/cmake_prefix_path.dsv'
+[1.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/cmake_prefix_path.sh'
+[1.285s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs/lib'
+[1.285s] Level 1:colcon.colcon_core.shell:create_environment_hook('aimdk_msgs', 'ld_library_path_lib')
+[1.286s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/ld_library_path_lib.ps1'
+[1.287s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/ld_library_path_lib.dsv'
+[1.289s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/ld_library_path_lib.sh'
+[1.290s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs/bin'
+[1.290s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs/lib/pkgconfig/aimdk_msgs.pc'
+[1.291s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs/lib/python3.10/site-packages'
+[1.291s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs/bin'
+[1.292s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/package.ps1'
+[1.294s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/package.dsv'
+[1.296s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/package.sh'
+[1.299s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/package.bash'
+[1.301s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/package.zsh'
+[1.306s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/aimdk_msgs/share/colcon-core/packages/aimdk_msgs)
+[1.308s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(aimdk_msgs)
+[1.308s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs' for CMake module files
+[1.311s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs' for CMake config files
+[1.328s] Level 1:colcon.colcon_core.shell:create_environment_hook('aimdk_msgs', 'cmake_prefix_path')
+[1.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/cmake_prefix_path.ps1'
+[1.330s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/cmake_prefix_path.dsv'
+[1.331s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/cmake_prefix_path.sh'
+[1.333s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs/lib'
+[1.333s] Level 1:colcon.colcon_core.shell:create_environment_hook('aimdk_msgs', 'ld_library_path_lib')
+[1.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/ld_library_path_lib.ps1'
+[1.335s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/ld_library_path_lib.dsv'
+[1.336s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/hook/ld_library_path_lib.sh'
+[1.337s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs/bin'
+[1.337s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs/lib/pkgconfig/aimdk_msgs.pc'
+[1.338s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs/lib/python3.10/site-packages'
+[1.338s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/aimdk_msgs/bin'
+[1.339s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/package.ps1'
+[1.340s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/package.dsv'
+[1.342s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/package.sh'
+[1.343s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/package.bash'
+[1.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/package.zsh'
+[1.345s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/aimdk_msgs/share/colcon-core/packages/aimdk_msgs)
+[1.347s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/agi/test/my_ws/src/my_battery' with build type 'ament_cmake'
+[1.347s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/agi/test/my_ws/src/my_battery'
+[1.347s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.347s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.367s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/agi/test/my_ws/src/my_face' with build type 'ament_python'
+[1.367s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_face', 'ament_prefix_path')
+[1.368s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_face/share/my_face/hook/ament_prefix_path.ps1'
+[1.374s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_face/share/my_face/hook/ament_prefix_path.dsv'
+[1.376s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_face/share/my_face/hook/ament_prefix_path.sh'
+[1.379s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.379s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.396s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/agi/test/my_ws/src/my_map' with build type 'ament_python'
+[1.396s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_map', 'ament_prefix_path')
+[1.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_map/share/my_map/hook/ament_prefix_path.ps1'
+[1.402s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_map/share/my_map/hook/ament_prefix_path.dsv'
+[1.403s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_map/share/my_map/hook/ament_prefix_path.sh'
+[1.405s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.405s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.422s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/agi/test/my_ws/src/my_voice' with build type 'ament_python'
+[1.422s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_voice', 'ament_prefix_path')
+[1.423s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_voice/share/my_voice/hook/ament_prefix_path.ps1'
+[1.424s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_voice/share/my_voice/hook/ament_prefix_path.dsv'
+[1.426s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_voice/share/my_voice/hook/ament_prefix_path.sh'
+[1.429s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.429s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.541s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/build/aimdk_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --install /home/agi/test/my_ws/build/aimdk_msgs
+[1.546s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/build/data_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --build /home/agi/test/my_ws/build/data_pkg -- -j8 -l8
+[1.547s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/build/data_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --install /home/agi/test/my_ws/build/data_pkg
+[1.548s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/build/my_battery': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_battery -- -j8 -l8
+[1.906s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/agi/test/my_ws/src/my_face'
+[1.907s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.907s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.329s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/agi/test/my_ws/src/my_map'
+[2.329s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.329s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.339s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_battery -- -j8 -l8
+[2.342s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/build/my_battery': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_battery
+[2.342s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(data_pkg)
+[2.343s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg' for CMake module files
+[2.344s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/build/data_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --install /home/agi/test/my_ws/build/data_pkg
+[2.345s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg' for CMake config files
+[2.346s] Level 1:colcon.colcon_core.shell:create_environment_hook('data_pkg', 'cmake_prefix_path')
+[2.346s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/cmake_prefix_path.ps1'
+[2.347s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/cmake_prefix_path.dsv'
+[2.348s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/cmake_prefix_path.sh'
+[2.349s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg/lib'
+[2.349s] Level 1:colcon.colcon_core.shell:create_environment_hook('data_pkg', 'ld_library_path_lib')
+[2.350s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/ld_library_path_lib.ps1'
+[2.350s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/ld_library_path_lib.dsv'
+[2.351s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/ld_library_path_lib.sh'
+[2.352s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg/bin'
+[2.352s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg/lib/pkgconfig/data_pkg.pc'
+[2.352s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg/lib/python3.10/site-packages'
+[2.353s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg/bin'
+[2.353s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.ps1'
+[2.354s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.dsv'
+[2.355s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.sh'
+[2.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.bash'
+[2.357s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.zsh'
+[2.358s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/data_pkg/share/colcon-core/packages/data_pkg)
+[2.359s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(data_pkg)
+[2.359s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg' for CMake module files
+[2.360s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg' for CMake config files
+[2.361s] Level 1:colcon.colcon_core.shell:create_environment_hook('data_pkg', 'cmake_prefix_path')
+[2.361s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/cmake_prefix_path.ps1'
+[2.362s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/cmake_prefix_path.dsv'
+[2.363s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/cmake_prefix_path.sh'
+[2.364s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg/lib'
+[2.364s] Level 1:colcon.colcon_core.shell:create_environment_hook('data_pkg', 'ld_library_path_lib')
+[2.364s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/ld_library_path_lib.ps1'
+[2.365s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/ld_library_path_lib.dsv'
+[2.365s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/hook/ld_library_path_lib.sh'
+[2.366s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg/bin'
+[2.366s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg/lib/pkgconfig/data_pkg.pc'
+[2.367s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg/lib/python3.10/site-packages'
+[2.367s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/data_pkg/bin'
+[2.368s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.ps1'
+[2.369s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.dsv'
+[2.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.sh'
+[2.370s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.bash'
+[2.371s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.zsh'
+[2.372s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/data_pkg/share/colcon-core/packages/data_pkg)
+[2.769s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/agi/test/my_ws/src/my_voice'
+[2.770s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.770s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.780s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/agi/test/my_ws/src/my_nav' with build type 'ament_python'
+[2.780s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_nav', 'ament_prefix_path')
+[2.781s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_nav/share/my_nav/hook/ament_prefix_path.ps1'
+[2.783s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/src/my_cv': PYTHONPATH=/home/agi/test/my_ws/build/my_cv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_cv build --build-base /home/agi/test/my_ws/build/my_cv/build install --record /home/agi/test/my_ws/build/my_cv/install.log --single-version-externally-managed install_data
+[2.784s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_nav/share/my_nav/hook/ament_prefix_path.dsv'
+[2.785s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_nav/share/my_nav/hook/ament_prefix_path.sh'
+[2.787s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.788s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.804s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_battery)
+[2.804s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery' for CMake module files
+[2.805s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery' for CMake config files
+[2.806s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_battery', 'cmake_prefix_path')
+[2.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_battery/share/my_battery/hook/cmake_prefix_path.ps1'
+[2.807s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_battery/share/my_battery/hook/cmake_prefix_path.dsv'
+[2.808s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_battery/share/my_battery/hook/cmake_prefix_path.sh'
+[2.809s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery/lib'
+[2.809s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery/bin'
+[2.809s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery/lib/pkgconfig/my_battery.pc'
+[2.810s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery/lib/python3.10/site-packages'
+[2.811s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery/bin'
+[2.812s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_battery/share/my_battery/package.ps1'
+[2.813s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_battery
+[2.815s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/my_battery/share/my_battery/package.dsv'
+[2.816s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_battery/share/my_battery/package.sh'
+[2.817s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_battery/share/my_battery/package.bash'
+[2.818s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_battery/share/my_battery/package.zsh'
+[2.819s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/my_battery/share/colcon-core/packages/my_battery)
+[2.820s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_battery)
+[2.820s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery' for CMake module files
+[2.821s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery' for CMake config files
+[2.821s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_battery', 'cmake_prefix_path')
+[2.822s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_battery/share/my_battery/hook/cmake_prefix_path.ps1'
+[2.823s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_battery/share/my_battery/hook/cmake_prefix_path.dsv'
+[2.824s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_battery/share/my_battery/hook/cmake_prefix_path.sh'
+[2.825s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery/lib'
+[2.825s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery/bin'
+[2.825s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery/lib/pkgconfig/my_battery.pc'
+[2.826s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery/lib/python3.10/site-packages'
+[2.826s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_battery/bin'
+[2.827s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_battery/share/my_battery/package.ps1'
+[2.828s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/my_battery/share/my_battery/package.dsv'
+[2.829s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_battery/share/my_battery/package.sh'
+[2.830s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_battery/share/my_battery/package.bash'
+[2.830s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_battery/share/my_battery/package.zsh'
+[2.831s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/my_battery/share/colcon-core/packages/my_battery)
+[3.646s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/agi/test/my_ws/src/my_nav'
+[3.647s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.647s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.927s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_cv' for CMake module files
+[3.930s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/src/my_cv' returned '0': PYTHONPATH=/home/agi/test/my_ws/build/my_cv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_cv build --build-base /home/agi/test/my_ws/build/my_cv/build install --record /home/agi/test/my_ws/build/my_cv/install.log --single-version-externally-managed install_data
+[3.931s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_cv' for CMake config files
+[3.932s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_cv', 'cmake_prefix_path')
+[3.933s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_cv/share/my_cv/hook/cmake_prefix_path.ps1'
+[3.934s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_cv/share/my_cv/hook/cmake_prefix_path.dsv'
+[3.935s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_cv/share/my_cv/hook/cmake_prefix_path.sh'
+[3.937s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_cv/lib'
+[3.937s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_cv/bin'
+[3.937s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_cv/lib/pkgconfig/my_cv.pc'
+[3.939s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages'
+[3.939s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_cv', 'pythonpath')
+[3.940s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_cv/share/my_cv/hook/pythonpath.ps1'
+[3.941s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_cv/share/my_cv/hook/pythonpath.dsv'
+[3.942s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_cv/share/my_cv/hook/pythonpath.sh'
+[3.943s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_cv/bin'
+[3.943s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_cv)
+[3.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_cv/share/my_cv/package.ps1'
+[3.945s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/my_cv/share/my_cv/package.dsv'
+[3.947s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_cv/share/my_cv/package.sh'
+[3.948s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_cv/share/my_cv/package.bash'
+[3.949s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_cv/share/my_cv/package.zsh'
+[3.950s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/my_cv/share/colcon-core/packages/my_cv)
+[4.013s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/src/my_face': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/agi/test/my_ws/build/my_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_face/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_face build --build-base /home/agi/test/my_ws/build/my_face/build install --record /home/agi/test/my_ws/build/my_face/install.log --single-version-externally-managed install_data
+[4.057s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/src/my_map': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/agi/test/my_ws/build/my_map/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_map/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_map build --build-base /home/agi/test/my_ws/build/my_map/build install --record /home/agi/test/my_ws/build/my_map/install.log --single-version-externally-managed install_data
+[4.380s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/src/my_voice': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/agi/test/my_ws/build/my_voice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_voice build --build-base /home/agi/test/my_ws/build/my_voice/build install --record /home/agi/test/my_ws/build/my_voice/install.log --single-version-externally-managed install_data
+[5.090s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/agi/test/my_ws/src/my_nav': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/data_pkg:/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble PYTHONPATH=/home/agi/test/my_ws/build/my_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_nav build --build-base /home/agi/test/my_ws/build/my_nav/build install --record /home/agi/test/my_ws/build/my_nav/install.log --single-version-externally-managed install_data
+[5.125s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_face' for CMake module files
+[5.126s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_face' for CMake config files
+[5.127s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_face/lib'
+[5.128s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_face/bin'
+[5.128s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_face/lib/pkgconfig/my_face.pc'
+[5.128s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_face/lib/python3.10/site-packages'
+[5.128s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_face', 'pythonpath')
+[5.129s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_face/share/my_face/hook/pythonpath.ps1'
+[5.130s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_face/share/my_face/hook/pythonpath.dsv'
+[5.130s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_face/share/my_face/hook/pythonpath.sh'
+[5.132s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_face/bin'
+[5.132s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_face)
+[5.132s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_face/share/my_face/package.ps1'
+[5.133s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/my_face/share/my_face/package.dsv'
+[5.135s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/src/my_face' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/agi/test/my_ws/build/my_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_face/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_face build --build-base /home/agi/test/my_ws/build/my_face/build install --record /home/agi/test/my_ws/build/my_face/install.log --single-version-externally-managed install_data
+[5.135s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_face/share/my_face/package.sh'
+[5.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_face/share/my_face/package.bash'
+[5.137s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_face/share/my_face/package.zsh'
+[5.138s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/my_face/share/colcon-core/packages/my_face)
+[5.268s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_map' for CMake module files
+[5.269s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_map' for CMake config files
+[5.270s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_map/lib'
+[5.270s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_map/bin'
+[5.270s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_map/lib/pkgconfig/my_map.pc'
+[5.271s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_map/lib/python3.10/site-packages'
+[5.271s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_map', 'pythonpath')
+[5.271s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_map/share/my_map/hook/pythonpath.ps1'
+[5.272s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_map/share/my_map/hook/pythonpath.dsv'
+[5.273s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_map/share/my_map/hook/pythonpath.sh'
+[5.274s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_map/bin'
+[5.274s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_map)
+[5.275s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_map/share/my_map/package.ps1'
+[5.276s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/my_map/share/my_map/package.dsv'
+[5.276s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_map/share/my_map/package.sh'
+[5.277s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_map/share/my_map/package.bash'
+[5.278s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_map/share/my_map/package.zsh'
+[5.279s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/my_map/share/colcon-core/packages/my_map)
+[5.280s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/src/my_map' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/agi/test/my_ws/build/my_map/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_map/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_map build --build-base /home/agi/test/my_ws/build/my_map/build install --record /home/agi/test/my_ws/build/my_map/install.log --single-version-externally-managed install_data
+[5.657s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_voice' for CMake module files
+[5.659s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_voice' for CMake config files
+[5.660s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_voice/lib'
+[5.660s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_voice/bin'
+[5.661s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_voice/lib/pkgconfig/my_voice.pc'
+[5.661s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages'
+[5.661s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_voice', 'pythonpath')
+[5.662s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_voice/share/my_voice/hook/pythonpath.ps1'
+[5.663s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_voice/share/my_voice/hook/pythonpath.dsv'
+[5.663s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/src/my_voice' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/agi/test/my_ws/build/my_voice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_voice build --build-base /home/agi/test/my_ws/build/my_voice/build install --record /home/agi/test/my_ws/build/my_voice/install.log --single-version-externally-managed install_data
+[5.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_voice/share/my_voice/hook/pythonpath.sh'
+[5.666s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_voice/bin'
+[5.666s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_voice)
+[5.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_voice/share/my_voice/package.ps1'
+[5.667s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/my_voice/share/my_voice/package.dsv'
+[5.668s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_voice/share/my_voice/package.sh'
+[5.669s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_voice/share/my_voice/package.bash'
+[5.669s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_voice/share/my_voice/package.zsh'
+[5.670s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/my_voice/share/colcon-core/packages/my_voice)
+[6.089s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_nav' for CMake module files
+[6.090s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/agi/test/my_ws/src/my_nav' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/data_pkg:/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble PYTHONPATH=/home/agi/test/my_ws/build/my_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_nav build --build-base /home/agi/test/my_ws/build/my_nav/build install --record /home/agi/test/my_ws/build/my_nav/install.log --single-version-externally-managed install_data
+[6.090s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_nav' for CMake config files
+[6.092s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_nav/lib'
+[6.092s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_nav/bin'
+[6.092s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_nav/lib/pkgconfig/my_nav.pc'
+[6.092s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages'
+[6.093s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_nav', 'pythonpath')
+[6.093s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_nav/share/my_nav/hook/pythonpath.ps1'
+[6.095s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/agi/test/my_ws/install/my_nav/share/my_nav/hook/pythonpath.dsv'
+[6.096s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/agi/test/my_ws/install/my_nav/share/my_nav/hook/pythonpath.sh'
+[6.097s] Level 1:colcon.colcon_core.environment:checking '/home/agi/test/my_ws/install/my_nav/bin'
+[6.097s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_nav)
+[6.098s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_nav/share/my_nav/package.ps1'
+[6.099s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/agi/test/my_ws/install/my_nav/share/my_nav/package.dsv'
+[6.100s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_nav/share/my_nav/package.sh'
+[6.101s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_nav/share/my_nav/package.bash'
+[6.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/agi/test/my_ws/install/my_nav/share/my_nav/package.zsh'
+[6.103s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/agi/test/my_ws/install/my_nav/share/colcon-core/packages/my_nav)
+[6.103s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[6.104s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[6.104s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[6.104s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[6.116s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[6.116s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[6.116s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[6.116s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[6.117s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[6.117s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[6.118s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/agi/test/my_ws/install/local_setup.ps1'
+[6.120s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/agi/test/my_ws/install/_local_setup_util_ps1.py'
+[6.122s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/agi/test/my_ws/install/setup.ps1'
+[6.124s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/agi/test/my_ws/install/local_setup.sh'
+[6.126s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/agi/test/my_ws/install/_local_setup_util_sh.py'
+[6.127s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/agi/test/my_ws/install/setup.sh'
+[6.129s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/agi/test/my_ws/install/local_setup.bash'
+[6.130s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/agi/test/my_ws/install/setup.bash'
+[6.132s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/agi/test/my_ws/install/local_setup.zsh'
+[6.133s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/agi/test/my_ws/install/setup.zsh'

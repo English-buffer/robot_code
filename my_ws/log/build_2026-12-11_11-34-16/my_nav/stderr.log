@@ -1,0 +1,7 @@
+/usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+  File "/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav/my_state.py", line 29
+    else msg.slam_state==3 and msg.main_state==3:
+         ^^^
+SyntaxError: expected ':'
+

@@ -1,0 +1,27 @@
+[3.427s] Invoking command in '/home/agi/test/my_ws/src/my_voice': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/agi/test/my_ws/build/my_voice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_voice build --build-base /home/agi/test/my_ws/build/my_voice/build install --record /home/agi/test/my_ws/build/my_voice/install.log --single-version-externally-managed install_data
+[4.100s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[4.100s]   warnings.warn(msg)
+[4.406s] running egg_info
+[4.453s] writing ../../build/my_voice/my_voice.egg-info/PKG-INFO
+[4.454s] writing dependency_links to ../../build/my_voice/my_voice.egg-info/dependency_links.txt
+[4.455s] writing entry points to ../../build/my_voice/my_voice.egg-info/entry_points.txt
+[4.455s] writing requirements to ../../build/my_voice/my_voice.egg-info/requires.txt
+[4.456s] writing top-level names to ../../build/my_voice/my_voice.egg-info/top_level.txt
+[4.618s] reading manifest file '../../build/my_voice/my_voice.egg-info/SOURCES.txt'
+[4.625s] writing manifest file '../../build/my_voice/my_voice.egg-info/SOURCES.txt'
+[4.627s] running build
+[4.627s] running build_py
+[4.634s] copying my_voice/__init__.py -> /home/agi/test/my_ws/build/my_voice/build/lib/my_voice
+[4.638s] copying my_voice/my_tts.py -> /home/agi/test/my_ws/build/my_voice/build/lib/my_voice
+[4.638s] running install
+[4.678s] running install_lib
+[4.753s] running install_data
+[4.754s] copying resource/my_voice -> /home/agi/test/my_ws/install/my_voice/share/ament_index/resource_index/packages
+[4.754s] copying package.xml -> /home/agi/test/my_ws/install/my_voice/share/my_voice
+[4.755s] running install_egg_info
+[4.821s] removing '/home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages/my_voice-0.0.0-py3.10.egg-info' (and everything under it)
+[4.823s] Copying ../../build/my_voice/my_voice.egg-info to /home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages/my_voice-0.0.0-py3.10.egg-info
+[4.827s] running install_scripts
+[5.313s] Installing my_tts script to /home/agi/test/my_ws/install/my_voice/lib/my_voice
+[5.313s] writing list of installed files to '/home/agi/test/my_ws/build/my_voice/install.log'
+[5.572s] Invoked command in '/home/agi/test/my_ws/src/my_voice' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/agi/test/my_ws/build/my_voice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_voice build --build-base /home/agi/test/my_ws/build/my_voice/build install --record /home/agi/test/my_ws/build/my_voice/install.log --single-version-externally-managed install_data

@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/pmu.dir/src/pmu.cpp.o[0m
+[100%] [32m[1mLinking CXX executable pmu[0m
+[100%] Built target pmu
+-- Install configuration: ""
+-- Installing: /home/agi/test/my_ws/install/my_battery/lib/my_battery/pmu
+-- Set non-toolchain portion of runtime path of "/home/agi/test/my_ws/install/my_battery/lib/my_battery/pmu" to ""
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/package_run_dependencies/my_battery
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/parent_prefix_path/my_battery
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/ament_prefix_path.sh
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/path.sh
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/path.dsv
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.bash
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.sh
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.zsh
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.dsv
+-- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/package.dsv
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/packages/my_battery
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/cmake/my_batteryConfig.cmake
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/cmake/my_batteryConfig-version.cmake
+-- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/package.xml

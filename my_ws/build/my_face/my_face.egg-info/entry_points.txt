@@ -1,0 +1,3 @@
+[console_scripts]
+my_face = my_face.my_face:main
+my_video = my_face.my_video:main

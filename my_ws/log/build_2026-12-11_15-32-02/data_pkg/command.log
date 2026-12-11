@@ -1,0 +1,4 @@
+Invoking command in '/home/agi/test/my_ws/build/data_pkg': /usr/local/bin/cmake --build /home/agi/test/my_ws/build/data_pkg -- -j8 -l8
+Invoked command in '/home/agi/test/my_ws/build/data_pkg' returned '0': /usr/local/bin/cmake --build /home/agi/test/my_ws/build/data_pkg -- -j8 -l8
+Invoking command in '/home/agi/test/my_ws/build/data_pkg': /usr/local/bin/cmake --install /home/agi/test/my_ws/build/data_pkg
+Invoked command in '/home/agi/test/my_ws/build/data_pkg' returned '0': /usr/local/bin/cmake --install /home/agi/test/my_ws/build/data_pkg

@@ -1,0 +1,27 @@
+[3.347s] Invoking command in '/home/agi/test/my_ws/src/my_voice': AMENT_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/agi/test/my_ws/build/my_voice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages:/home/agi/test/my_ws/install/aimdk_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_voice build --build-base /home/agi/test/my_ws/build/my_voice/build install --record /home/agi/test/my_ws/build/my_voice/install.log --single-version-externally-managed install_data
+[3.797s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[3.797s]   warnings.warn(msg)
+[4.066s] running egg_info
+[4.114s] writing ../../build/my_voice/my_voice.egg-info/PKG-INFO
+[4.115s] writing dependency_links to ../../build/my_voice/my_voice.egg-info/dependency_links.txt
+[4.117s] writing entry points to ../../build/my_voice/my_voice.egg-info/entry_points.txt
+[4.118s] writing requirements to ../../build/my_voice/my_voice.egg-info/requires.txt
+[4.118s] writing top-level names to ../../build/my_voice/my_voice.egg-info/top_level.txt
+[4.196s] reading manifest file '../../build/my_voice/my_voice.egg-info/SOURCES.txt'
+[4.201s] writing manifest file '../../build/my_voice/my_voice.egg-info/SOURCES.txt'
+[4.202s] running build
+[4.202s] running build_py
+[4.203s] copying my_voice/__init__.py -> /home/agi/test/my_ws/build/my_voice/build/lib/my_voice
+[4.203s] copying my_voice/my_tts.py -> /home/agi/test/my_ws/build/my_voice/build/lib/my_voice
+[4.205s] running install
+[4.212s] running install_lib
+[4.262s] running install_data
+[4.264s] copying resource/my_voice -> /home/agi/test/my_ws/install/my_voice/share/ament_index/resource_index/packages
+[4.266s] copying package.xml -> /home/agi/test/my_ws/install/my_voice/share/my_voice
+[4.266s] running install_egg_info
+[4.302s] removing '/home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages/my_voice-0.0.0-py3.10.egg-info' (and everything under it)
+[4.304s] Copying ../../build/my_voice/my_voice.egg-info to /home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages/my_voice-0.0.0-py3.10.egg-info
+[4.308s] running install_scripts
+[4.577s] Installing my_tts script to /home/agi/test/my_ws/install/my_voice/lib/my_voice
+[4.578s] writing list of installed files to '/home/agi/test/my_ws/build/my_voice/install.log'
+[4.673s] Invoked command in '/home/agi/test/my_ws/src/my_voice' returned '0': AMENT_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/agi/test/my_ws/build/my_voice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_voice/lib/python3.10/site-packages:/home/agi/test/my_ws/install/aimdk_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_voice build --build-base /home/agi/test/my_ws/build/my_voice/build install --record /home/agi/test/my_ws/build/my_voice/install.log --single-version-externally-managed install_data

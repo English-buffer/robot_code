@@ -1,0 +1,164 @@
+[0.060s] Invoking command in '/home/agi/test/my_ws/build/data_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --build /home/agi/test/my_ws/build/data_pkg -- -j8 -l8
+[0.137s] [ 10%] Built target data_pkg__rosidl_generator_c
+[0.172s] [ 10%] Built target ament_cmake_python_copy_data_pkg
+[0.198s] [ 20%] Built target data_pkg__rosidl_typesupport_c
+[1.323s] running egg_info
+[1.495s] writing data_pkg.egg-info/PKG-INFO
+[1.498s] writing dependency_links to data_pkg.egg-info/dependency_links.txt
+[1.506s] writing top-level names to data_pkg.egg-info/top_level.txt
+[1.531s] reading manifest file 'data_pkg.egg-info/SOURCES.txt'
+[1.531s] writing manifest file 'data_pkg.egg-info/SOURCES.txt'
+[1.534s] [ 20%] Built target ament_cmake_python_build_data_pkg_egg
+[1.536s] [ 30%] Built target data_pkg__rosidl_typesupport_introspection_c
+[1.539s] [ 41%] Built target data_pkg__rosidl_typesupport_fastrtps_c
+[1.539s] [ 43%] Built target data_pkg__cpp
+[1.542s] [ 53%] Built target data_pkg__rosidl_typesupport_fastrtps_cpp
+[1.542s] [ 64%] Built target data_pkg__rosidl_typesupport_cpp
+[1.581s] [ 74%] Built target data_pkg__rosidl_typesupport_introspection_cpp
+[1.610s] [ 74%] Built target data_pkg
+[1.646s] [ 76%] Built target data_pkg__py
+[1.683s] [ 84%] Built target data_pkg__rosidl_generator_py
+[1.731s] [ 89%] Built target data_pkg__rosidl_typesupport_fastrtps_c__pyext
+[1.767s] [ 94%] Built target data_pkg__rosidl_typesupport_c__pyext
+[1.797s] [100%] Built target data_pkg__rosidl_typesupport_introspection_c__pyext
+[2.809s] Invoked command in '/home/agi/test/my_ws/build/data_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --build /home/agi/test/my_ws/build/data_pkg -- -j8 -l8
+[2.815s] Invoking command in '/home/agi/test/my_ws/build/data_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --install /home/agi/test/my_ws/build/data_pkg
+[3.371s] -- Install configuration: ""
+[3.371s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/ament_index/resource_index/rosidl_interfaces/data_pkg
+[3.371s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg
+[3.371s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg
+[3.372s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail
+[3.372s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__type_support.h
+[3.372s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__struct.h
+[3.372s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__functions.c
+[3.372s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__struct.h
+[3.372s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__type_support.h
+[3.372s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__functions.h
+[3.372s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__functions.c
+[3.372s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__functions.h
+[3.372s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/nav_target.h
+[3.373s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/rosidl_generator_c__visibility_control.h
+[3.373s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/task.h
+[3.373s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/environment/library_path.sh
+[3.373s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/environment/library_path.dsv
+[3.373s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/lib/libdata_pkg__rosidl_generator_c.so
+[3.373s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg
+[3.373s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg
+[3.373s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.373s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail
+[3.373s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__rosidl_typesupport_fastrtps_c.h
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__rosidl_typesupport_fastrtps_c.h
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/lib/libdata_pkg__rosidl_typesupport_fastrtps_c.so
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__rosidl_typesupport_introspection_c.h
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__rosidl_typesupport_introspection_c.h
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__type_support.c
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__type_support.c
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.374s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/lib/libdata_pkg__rosidl_typesupport_introspection_c.so
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/lib/libdata_pkg__rosidl_typesupport_c.so
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/nav_target.hpp
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__builder.hpp
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__type_support.hpp
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__traits.hpp
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__builder.hpp
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__struct.hpp
+[3.375s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__type_support.hpp
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__struct.hpp
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__traits.hpp
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/task.hpp
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/dds_fastrtps
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__rosidl_typesupport_fastrtps_cpp.hpp
+[3.376s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__rosidl_typesupport_fastrtps_cpp.hpp
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/lib/libdata_pkg__rosidl_typesupport_fastrtps_cpp.so
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__rosidl_typesupport_introspection_cpp.hpp
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/nav_target__type_support.cpp
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__type_support.cpp
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/include/data_pkg/data_pkg/msg/detail/task__rosidl_typesupport_introspection_cpp.hpp
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/lib/libdata_pkg__rosidl_typesupport_introspection_cpp.so
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/lib/libdata_pkg__rosidl_typesupport_cpp.so
+[3.377s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/environment/pythonpath.sh
+[3.378s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/environment/pythonpath.dsv
+[3.378s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg-0.0.0-py3.10.egg-info
+[3.378s] -- Installing: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg-0.0.0-py3.10.egg-info/top_level.txt
+[3.379s] -- Installing: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg-0.0.0-py3.10.egg-info/PKG-INFO
+[3.379s] -- Installing: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.379s] -- Installing: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.380s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg
+[3.381s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/_data_pkg_s.ep.rosidl_typesupport_c.c
+[3.394s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/libdata_pkg__rosidl_generator_py.so
+[3.394s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/_data_pkg_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.394s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/__init__.py
+[3.394s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/msg
+[3.395s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/msg/_task.py
+[3.395s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/msg/__init__.py
+[3.395s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/msg/_task_s.c
+[3.395s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/msg/_nav_target.py
+[3.395s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/msg/_nav_target_s.c
+[3.395s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/data_pkg_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[3.395s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/data_pkg_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[3.395s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/_data_pkg_s.ep.rosidl_typesupport_introspection_c.c
+[3.395s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/data_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[3.395s] Listing '/home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg'...
+[3.396s] Listing '/home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/msg'...
+[3.396s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/data_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[3.396s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/data_pkg_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[3.396s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/local/lib/python3.10/dist-packages/data_pkg/data_pkg_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[3.396s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/lib/libdata_pkg__rosidl_generator_py.so
+[3.396s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/msg/NavTarget.idl
+[3.396s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/msg/Task.idl
+[3.396s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/msg/NavTarget.msg
+[3.396s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/msg/Task.msg
+[3.396s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/ament_index/resource_index/package_run_dependencies/data_pkg
+[3.396s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/ament_index/resource_index/parent_prefix_path/data_pkg
+[3.397s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/environment/ament_prefix_path.sh
+[3.397s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/environment/ament_prefix_path.dsv
+[3.397s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/environment/path.sh
+[3.397s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/environment/path.dsv
+[3.411s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/local_setup.bash
+[3.411s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/local_setup.sh
+[3.411s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/local_setup.zsh
+[3.411s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/local_setup.dsv
+[3.412s] -- Installing: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.dsv
+[3.412s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/ament_index/resource_index/packages/data_pkg
+[3.412s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/export_data_pkg__rosidl_generator_cExport.cmake
+[3.412s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/export_data_pkg__rosidl_generator_cExport-noconfig.cmake
+[3.412s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/export_data_pkg__rosidl_typesupport_fastrtps_cExport.cmake
+[3.412s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/export_data_pkg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.412s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/data_pkg__rosidl_typesupport_introspection_cExport.cmake
+[3.412s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/data_pkg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.412s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/data_pkg__rosidl_typesupport_cExport.cmake
+[3.412s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/data_pkg__rosidl_typesupport_cExport-noconfig.cmake
+[3.413s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/export_data_pkg__rosidl_generator_cppExport.cmake
+[3.413s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/export_data_pkg__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.413s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/export_data_pkg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.413s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/data_pkg__rosidl_typesupport_introspection_cppExport.cmake
+[3.413s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/data_pkg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.413s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/data_pkg__rosidl_typesupport_cppExport.cmake
+[3.413s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/data_pkg__rosidl_typesupport_cppExport-noconfig.cmake
+[3.413s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/export_data_pkg__rosidl_generator_pyExport.cmake
+[3.413s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/export_data_pkg__rosidl_generator_pyExport-noconfig.cmake
+[3.414s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/rosidl_cmake-extras.cmake
+[3.414s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.414s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/ament_cmake_export_libraries-extras.cmake
+[3.414s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/ament_cmake_export_targets-extras.cmake
+[3.414s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.414s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.414s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.414s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/data_pkgConfig.cmake
+[3.414s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/cmake/data_pkgConfig-version.cmake
+[3.414s] -- Up-to-date: /home/agi/test/my_ws/install/data_pkg/share/data_pkg/package.xml
+[3.488s] Invoked command in '/home/agi/test/my_ws/build/data_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/agi/test/my_ws/install/my_voice:/home/agi/test/my_ws/install/my_nav:/home/agi/test/my_ws/install/my_map:/home/agi/test/my_ws/install/my_face /usr/local/bin/cmake --install /home/agi/test/my_ws/build/data_pkg

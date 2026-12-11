@@ -1,0 +1,47 @@
+[0.003s] Invoking command in '/home/agi/test/my_ws/build/my_battery': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_battery -- -j8 -l8
+[0.008s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.429s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.487s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.494s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.510s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.533s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.562s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.643s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.645s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.836s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.936s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.965s] -- Found aimdk_msgs: 0.0.0 (/home/agi/test/my_ws/install/aimdk_msgs/share/aimdk_msgs/cmake)
+[1.120s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.263s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.263s] -- Configured cppcheck include dirs: 
+[1.263s] -- Configured cppcheck exclude dirs and/or files: 
+[1.264s] -- Added test 'lint_cmake' to check CMake code style
+[1.266s] -- Added test 'uncrustify' to check C / C++ code style
+[1.266s] -- Configured uncrustify additional arguments: 
+[1.266s] -- Added test 'xmllint' to check XML markup files
+[1.268s] -- Configuring done (1.3s)
+[1.298s] -- Generating done (0.0s)
+[1.310s] -- Build files have been written to: /home/agi/test/my_ws/build/my_battery
+[1.357s] [ 50%] [32m[1mLinking CXX executable pmu[0m
+[2.166s] [100%] Built target pmu
+[2.174s] Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_battery -- -j8 -l8
+[2.176s] Invoking command in '/home/agi/test/my_ws/build/my_battery': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_battery
+[2.180s] -- Install configuration: ""
+[2.180s] -- Installing: /home/agi/test/my_ws/install/my_battery/lib/my_battery/pmu
+[2.186s] -- Set non-toolchain portion of runtime path of "/home/agi/test/my_ws/install/my_battery/lib/my_battery/pmu" to ""
+[2.186s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/package_run_dependencies/my_battery
+[2.186s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/parent_prefix_path/my_battery
+[2.187s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/ament_prefix_path.sh
+[2.187s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/ament_prefix_path.dsv
+[2.187s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/path.sh
+[2.187s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/environment/path.dsv
+[2.188s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.bash
+[2.188s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.sh
+[2.188s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.zsh
+[2.188s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/local_setup.dsv
+[2.193s] -- Installing: /home/agi/test/my_ws/install/my_battery/share/my_battery/package.dsv
+[2.193s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/ament_index/resource_index/packages/my_battery
+[2.193s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/cmake/my_batteryConfig.cmake
+[2.193s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/cmake/my_batteryConfig-version.cmake
+[2.193s] -- Up-to-date: /home/agi/test/my_ws/install/my_battery/share/my_battery/package.xml
+[2.199s] Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_battery

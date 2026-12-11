@@ -1,0 +1,6 @@
+Invoking command in '/home/agi/test/my_ws/build/my_battery': /usr/local/bin/cmake /home/agi/test/my_ws/src/my_battery -DCMAKE_INSTALL_PREFIX=/home/agi/test/my_ws/install/my_battery
+Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': /usr/local/bin/cmake /home/agi/test/my_ws/src/my_battery -DCMAKE_INSTALL_PREFIX=/home/agi/test/my_ws/install/my_battery
+Invoking command in '/home/agi/test/my_ws/build/my_battery': /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_battery -- -j8 -l8
+Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_battery -- -j8 -l8
+Invoking command in '/home/agi/test/my_ws/build/my_battery': /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_battery
+Invoked command in '/home/agi/test/my_ws/build/my_battery' returned '0': /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_battery

@@ -1,0 +1,2 @@
+Invoking command in '/home/agi/test/my_ws/build/data_pkg': /usr/local/bin/cmake /home/agi/test/my_ws/src/data_pkg -DCMAKE_INSTALL_PREFIX=/home/agi/test/my_ws/install/data_pkg
+Invoked command in '/home/agi/test/my_ws/build/data_pkg' returned '1': /usr/local/bin/cmake /home/agi/test/my_ws/src/data_pkg -DCMAKE_INSTALL_PREFIX=/home/agi/test/my_ws/install/data_pkg

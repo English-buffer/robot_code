@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "data_pkg__py",
+		"source" : "/home/agi/test/my_ws/build/data_pkg/data_pkg__py"
+	}
+}

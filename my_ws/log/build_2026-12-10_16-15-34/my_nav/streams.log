@@ -1,0 +1,33 @@
+[3.524s] Invoking command in '/home/agi/test/my_ws/src/my_nav': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble PYTHONPATH=/home/agi/test/my_ws/build/my_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_nav build --build-base /home/agi/test/my_ws/build/my_nav/build install --record /home/agi/test/my_ws/build/my_nav/install.log --single-version-externally-managed install_data
+[4.014s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[4.014s]   warnings.warn(msg)
+[4.279s] running egg_info
+[4.320s] writing ../../build/my_nav/my_nav.egg-info/PKG-INFO
+[4.321s] writing dependency_links to ../../build/my_nav/my_nav.egg-info/dependency_links.txt
+[4.322s] writing entry points to ../../build/my_nav/my_nav.egg-info/entry_points.txt
+[4.322s] writing requirements to ../../build/my_nav/my_nav.egg-info/requires.txt
+[4.323s] writing top-level names to ../../build/my_nav/my_nav.egg-info/top_level.txt
+[4.415s] reading manifest file '../../build/my_nav/my_nav.egg-info/SOURCES.txt'
+[4.418s] writing manifest file '../../build/my_nav/my_nav.egg-info/SOURCES.txt'
+[4.427s] running build
+[4.427s] running build_py
+[4.428s] copying my_nav/my_restart.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[4.428s] copying my_nav/my_nav.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[4.429s] copying my_nav/__init__.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[4.431s] copying my_nav/my_local.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[4.432s] running install
+[4.444s] running install_lib
+[4.504s] copying /home/agi/test/my_ws/build/my_nav/build/lib/my_nav/my_local.py -> /home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav
+[4.509s] byte-compiling /home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav/my_local.py to my_local.cpython-310.pyc
+[4.515s] running install_data
+[4.517s] copying resource/my_nav -> /home/agi/test/my_ws/install/my_nav/share/ament_index/resource_index/packages
+[4.517s] copying package.xml -> /home/agi/test/my_ws/install/my_nav/share/my_nav
+[4.517s] running install_egg_info
+[4.576s] removing '/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav-0.0.0-py3.10.egg-info' (and everything under it)
+[4.577s] Copying ../../build/my_nav/my_nav.egg-info to /home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav-0.0.0-py3.10.egg-info
+[4.592s] running install_scripts
+[5.043s] Installing my_local script to /home/agi/test/my_ws/install/my_nav/lib/my_nav
+[5.044s] Installing my_nav script to /home/agi/test/my_ws/install/my_nav/lib/my_nav
+[5.045s] Installing my_restart script to /home/agi/test/my_ws/install/my_nav/lib/my_nav
+[5.045s] writing list of installed files to '/home/agi/test/my_ws/build/my_nav/install.log'
+[5.169s] Invoked command in '/home/agi/test/my_ws/src/my_nav' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/opt/ros/humble PYTHONPATH=/home/agi/test/my_ws/build/my_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_nav build --build-base /home/agi/test/my_ws/build/my_nav/build install --record /home/agi/test/my_ws/build/my_nav/install.log --single-version-externally-managed install_data

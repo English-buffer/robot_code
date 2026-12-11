@@ -1,0 +1,57 @@
+[0.035s] Invoking command in '/home/agi/test/my_ws/build/my_cv': /usr/local/bin/cmake /home/agi/test/my_ws/src/my_cv -DCMAKE_INSTALL_PREFIX=/home/agi/test/my_ws/install/my_cv
+[0.414s] -- The C compiler identification is GNU 11.4.0
+[0.626s] -- The CXX compiler identification is GNU 11.4.0
+[0.626s] -- Detecting C compiler ABI info
+[0.629s] -- Detecting C compiler ABI info - done
+[0.635s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.635s] -- Detecting C compile features
+[0.635s] -- Detecting C compile features - done
+[0.636s] -- Detecting CXX compiler ABI info
+[0.775s] -- Detecting CXX compiler ABI info - done
+[0.791s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.792s] -- Detecting CXX compile features
+[0.793s] -- Detecting CXX compile features - done
+[0.797s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.051s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.241s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[1.324s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.333s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.350s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.382s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.420s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.527s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.533s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.697s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.742s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.824s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.843s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.957s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.960s] -- Found Threads: TRUE  
+[2.056s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.177s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.331s] -- Added test 'lint_cmake' to check CMake code style
+[2.334s] -- Added test 'xmllint' to check XML markup files
+[2.338s] -- Configuring done (2.3s)
+[2.352s] -- Generating done (0.0s)
+[2.358s] -- Build files have been written to: /home/agi/test/my_ws/build/my_cv
+[2.392s] Invoked command in '/home/agi/test/my_ws/build/my_cv' returned '0': /usr/local/bin/cmake /home/agi/test/my_ws/src/my_cv -DCMAKE_INSTALL_PREFIX=/home/agi/test/my_ws/install/my_cv
+[2.394s] Invoking command in '/home/agi/test/my_ws/build/my_cv': /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_cv -- -j8 -l8
+[2.424s] Invoked command in '/home/agi/test/my_ws/build/my_cv' returned '0': /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_cv -- -j8 -l8
+[2.427s] Invoking command in '/home/agi/test/my_ws/build/my_cv': /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_cv
+[2.430s] -- Install configuration: ""
+[2.431s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/ament_index/resource_index/package_run_dependencies/my_cv
+[2.432s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/ament_index/resource_index/parent_prefix_path/my_cv
+[2.433s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/environment/ament_prefix_path.sh
+[2.433s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/environment/ament_prefix_path.dsv
+[2.433s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/environment/path.sh
+[2.435s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/environment/path.dsv
+[2.435s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/local_setup.bash
+[2.435s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/local_setup.sh
+[2.435s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/local_setup.zsh
+[2.436s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/local_setup.dsv
+[2.437s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/package.dsv
+[2.437s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/ament_index/resource_index/packages/my_cv
+[2.437s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/cmake/my_cvConfig.cmake
+[2.438s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/cmake/my_cvConfig-version.cmake
+[2.438s] -- Installing: /home/agi/test/my_ws/install/my_cv/share/my_cv/package.xml
+[2.441s] Invoked command in '/home/agi/test/my_ws/build/my_cv' returned '0': /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_cv

@@ -1,0 +1,27 @@
+[3.254s] Invoking command in '/home/agi/test/my_ws/src/my_cv': PYTHONPATH=/home/agi/test/my_ws/build/my_cv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_cv build --build-base /home/agi/test/my_ws/build/my_cv/build install --record /home/agi/test/my_ws/build/my_cv/install.log --single-version-externally-managed install_data
+[3.808s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[3.808s]   warnings.warn(msg)
+[4.051s] running egg_info
+[4.091s] writing ../../build/my_cv/my_cv.egg-info/PKG-INFO
+[4.092s] writing dependency_links to ../../build/my_cv/my_cv.egg-info/dependency_links.txt
+[4.093s] writing entry points to ../../build/my_cv/my_cv.egg-info/entry_points.txt
+[4.093s] writing requirements to ../../build/my_cv/my_cv.egg-info/requires.txt
+[4.094s] writing top-level names to ../../build/my_cv/my_cv.egg-info/top_level.txt
+[4.173s] reading manifest file '../../build/my_cv/my_cv.egg-info/SOURCES.txt'
+[4.176s] writing manifest file '../../build/my_cv/my_cv.egg-info/SOURCES.txt'
+[4.176s] running build
+[4.176s] running build_py
+[4.177s] copying my_cv/__init__.py -> /home/agi/test/my_ws/build/my_cv/build/lib/my_cv
+[4.178s] copying my_cv/my_cv.py -> /home/agi/test/my_ws/build/my_cv/build/lib/my_cv
+[4.178s] running install
+[4.190s] running install_lib
+[4.239s] running install_data
+[4.239s] copying resource/my_cv -> /home/agi/test/my_ws/install/my_cv/share/ament_index/resource_index/packages
+[4.239s] copying package.xml -> /home/agi/test/my_ws/install/my_cv/share/my_cv
+[4.240s] running install_egg_info
+[4.278s] removing '/home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages/my_cv-0.0.0-py3.10.egg-info' (and everything under it)
+[4.279s] Copying ../../build/my_cv/my_cv.egg-info to /home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages/my_cv-0.0.0-py3.10.egg-info
+[4.283s] running install_scripts
+[4.583s] Installing my_cv script to /home/agi/test/my_ws/install/my_cv/lib/my_cv
+[4.585s] writing list of installed files to '/home/agi/test/my_ws/build/my_cv/install.log'
+[4.714s] Invoked command in '/home/agi/test/my_ws/src/my_cv' returned '0': PYTHONPATH=/home/agi/test/my_ws/build/my_cv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_cv/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_cv build --build-base /home/agi/test/my_ws/build/my_cv/build install --record /home/agi/test/my_ws/build/my_cv/install.log --single-version-externally-managed install_data

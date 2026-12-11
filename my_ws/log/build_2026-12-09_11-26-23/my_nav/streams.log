@@ -1,0 +1,28 @@
+[2.959s] Invoking command in '/home/agi/test/my_ws/src/my_nav': PYTHONPATH=/home/agi/test/my_ws/build/my_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_nav build --build-base /home/agi/test/my_ws/build/my_nav/build install --record /home/agi/test/my_ws/build/my_nav/install.log --single-version-externally-managed install_data
+[3.674s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[3.675s]   warnings.warn(msg)
+[4.102s] running egg_info
+[4.154s] writing ../../build/my_nav/my_nav.egg-info/PKG-INFO
+[4.155s] writing dependency_links to ../../build/my_nav/my_nav.egg-info/dependency_links.txt
+[4.156s] writing entry points to ../../build/my_nav/my_nav.egg-info/entry_points.txt
+[4.158s] writing requirements to ../../build/my_nav/my_nav.egg-info/requires.txt
+[4.159s] writing top-level names to ../../build/my_nav/my_nav.egg-info/top_level.txt
+[4.271s] reading manifest file '../../build/my_nav/my_nav.egg-info/SOURCES.txt'
+[4.276s] writing manifest file '../../build/my_nav/my_nav.egg-info/SOURCES.txt'
+[4.277s] running build
+[4.279s] running build_py
+[4.280s] copying my_nav/my_restart.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[4.281s] copying my_nav/my_nav.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[4.282s] copying my_nav/__init__.py -> /home/agi/test/my_ws/build/my_nav/build/lib/my_nav
+[4.286s] running install
+[4.296s] running install_lib
+[4.353s] running install_data
+[4.353s] copying resource/my_nav -> /home/agi/test/my_ws/install/my_nav/share/ament_index/resource_index/packages
+[4.354s] copying package.xml -> /home/agi/test/my_ws/install/my_nav/share/my_nav
+[4.354s] running install_egg_info
+[4.410s] removing '/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav-0.0.0-py3.10.egg-info' (and everything under it)
+[4.411s] Copying ../../build/my_nav/my_nav.egg-info to /home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages/my_nav-0.0.0-py3.10.egg-info
+[4.418s] running install_scripts
+[4.870s] Installing my_restart script to /home/agi/test/my_ws/install/my_nav/lib/my_nav
+[4.870s] writing list of installed files to '/home/agi/test/my_ws/build/my_nav/install.log'
+[4.987s] Invoked command in '/home/agi/test/my_ws/src/my_nav' returned '0': PYTHONPATH=/home/agi/test/my_ws/build/my_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_nav build --build-base /home/agi/test/my_ws/build/my_nav/build install --record /home/agi/test/my_ws/build/my_nav/install.log --single-version-externally-managed install_data

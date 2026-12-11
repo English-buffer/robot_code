@@ -1,0 +1,6 @@
+Invoking command in '/home/agi/test/my_ws/build/my_cv': /usr/local/bin/cmake /home/agi/test/my_ws/src/my_cv -DCMAKE_INSTALL_PREFIX=/home/agi/test/my_ws/install/my_cv
+Invoked command in '/home/agi/test/my_ws/build/my_cv' returned '0': /usr/local/bin/cmake /home/agi/test/my_ws/src/my_cv -DCMAKE_INSTALL_PREFIX=/home/agi/test/my_ws/install/my_cv
+Invoking command in '/home/agi/test/my_ws/build/my_cv': /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_cv -- -j8 -l8
+Invoked command in '/home/agi/test/my_ws/build/my_cv' returned '0': /usr/local/bin/cmake --build /home/agi/test/my_ws/build/my_cv -- -j8 -l8
+Invoking command in '/home/agi/test/my_ws/build/my_cv': /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_cv
+Invoked command in '/home/agi/test/my_ws/build/my_cv' returned '0': /usr/local/bin/cmake --install /home/agi/test/my_ws/build/my_cv

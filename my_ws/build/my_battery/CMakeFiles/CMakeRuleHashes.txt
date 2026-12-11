@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+7a9f22b4d9b0e942fa17bc888598153d CMakeFiles/my_battery_uninstall

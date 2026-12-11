@@ -1,0 +1,29 @@
+[4.907s] Invoking command in '/home/agi/test/my_ws/src/my_face': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/agi/test/my_ws/build/my_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_face/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_face build --build-base /home/agi/test/my_ws/build/my_face/build install --record /home/agi/test/my_ws/build/my_face/install.log --single-version-externally-managed install_data
+[5.428s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[5.428s]   warnings.warn(msg)
+[5.692s] running egg_info
+[5.726s] writing ../../build/my_face/my_face.egg-info/PKG-INFO
+[5.728s] writing dependency_links to ../../build/my_face/my_face.egg-info/dependency_links.txt
+[5.729s] writing entry points to ../../build/my_face/my_face.egg-info/entry_points.txt
+[5.731s] writing requirements to ../../build/my_face/my_face.egg-info/requires.txt
+[5.732s] writing top-level names to ../../build/my_face/my_face.egg-info/top_level.txt
+[5.810s] reading manifest file '../../build/my_face/my_face.egg-info/SOURCES.txt'
+[5.814s] writing manifest file '../../build/my_face/my_face.egg-info/SOURCES.txt'
+[5.815s] running build
+[5.816s] running build_py
+[5.817s] copying my_face/my_face.py -> /home/agi/test/my_ws/build/my_face/build/lib/my_face
+[5.818s] copying my_face/__init__.py -> /home/agi/test/my_ws/build/my_face/build/lib/my_face
+[5.819s] copying my_face/my_video.py -> /home/agi/test/my_ws/build/my_face/build/lib/my_face
+[5.821s] running install
+[5.829s] running install_lib
+[5.875s] running install_data
+[5.875s] copying resource/my_face -> /home/agi/test/my_ws/install/my_face/share/ament_index/resource_index/packages
+[5.876s] copying package.xml -> /home/agi/test/my_ws/install/my_face/share/my_face
+[5.877s] running install_egg_info
+[5.915s] removing '/home/agi/test/my_ws/install/my_face/lib/python3.10/site-packages/my_face-0.0.0-py3.10.egg-info' (and everything under it)
+[5.917s] Copying ../../build/my_face/my_face.egg-info to /home/agi/test/my_ws/install/my_face/lib/python3.10/site-packages/my_face-0.0.0-py3.10.egg-info
+[5.918s] running install_scripts
+[6.242s] Installing my_face script to /home/agi/test/my_ws/install/my_face/lib/my_face
+[6.243s] Installing my_video script to /home/agi/test/my_ws/install/my_face/lib/my_face
+[6.244s] writing list of installed files to '/home/agi/test/my_ws/build/my_face/install.log'
+[6.451s] Invoked command in '/home/agi/test/my_ws/src/my_face' returned '0': CMAKE_PREFIX_PATH=/home/agi/test/my_ws/install/aimdk_msgs:/home/agi/test/my_ws/install/my_cv:/home/agi/test/my_ws/install/my_battery:/home/agi/test/my_ws/install/data_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/agi/test/my_ws/install/aimdk_msgs/lib:/home/agi/test/my_ws/install/data_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/agi/test/my_ws/build/my_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/agi/test/my_ws/install/my_face/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_face build --build-base /home/agi/test/my_ws/build/my_face/build install --record /home/agi/test/my_ws/build/my_face/install.log --single-version-externally-managed install_data
